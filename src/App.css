@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  /* color-scheme: light dark; */
+  /* color: #9b5de5; */
+  color: #fffbeb;
+
+  background-color: #242424;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3em;
+  font-weight: bold;
+}
+
+a {
+  font-weight: bold;
+}
+
+
+
+section {
+  scroll-margin-top: 80px;
+}
+
+
+
+@theme {
+  --color-primary: #ff6f00;
+  --color-secondary: #fffbeb;
+}
