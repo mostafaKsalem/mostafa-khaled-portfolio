@@ -29,7 +29,7 @@ function About() {
           clean code and high-quality delivery.{" "}
         </p>
         <p className="mt-10 text-2xl w-fit font-normal text-white/80 text-center">
-          I'm have 1 year experience in designing mobile applications with
+          I have 1 year experience in designing mobile applications with
           flutter.
         </p>
         <h3 className="text-primary font-semibold text-2xl mt-10">
